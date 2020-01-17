@@ -1,1 +1,3 @@
-TODO
+Your privacy is important to us. Jiotty Photos Uploader does not store any personal information outside of your own computer. Your Google account login credentials are stored in an encrypted form on your computer only and are only used to connect to Google Photos. Your media, such as photos and videos, are uploaded to your Google Photos gallery and are never copied anywhere else.
+
+This policy is effective as of 17 January 2020.
