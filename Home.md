@@ -15,5 +15,7 @@ will result in the following layout in your Google Photos gallery:
 | photos1.jpg | Folder1                          |
 | photos2.jpg | *Will not be added to any album* |
 | video1.mov  | Folder1: Folder2                 |
+
+To download an installer, go to [[Downloads|Downloads]].
  
 [[Privacy Policy|Privacy Policy]]
