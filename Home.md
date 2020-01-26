@@ -17,3 +17,4 @@ will result in the following layout in your Google Photos gallery:
 | video1.mov  | Folder1: Folder2                 |
  
 [[Privacy Policy|Privacy Policy]]
+[[Downloads|Downloads]]
