@@ -12,8 +12,8 @@ will result in the following layout in your Google Photos gallery:
 
 | Media item  | Will be uploaded to album        |
 |-------------|----------------------------------|
-| photos1.jpg | Folder1                          |
-| photos2.jpg | *Will not be added to any album* |
+| photo1.jpg | Folder1                          |
+| photo2.jpg | *Will not be added to any album* |
 | video1.mov  | Folder1: Folder2                 |
 
 The app is able to resume where it left off, so it will not attempt to re-upload all those photos and videos it already uploaded, unless you ask it to. 
