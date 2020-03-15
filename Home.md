@@ -8,7 +8,7 @@ Folder1
        video1.mov    
 photo2.jpg
 ```
-will result in the following layout in your Google Photos gallery:
+will result in this layout in your Google Photos gallery:
 
 | Media item  | Will be uploaded to album        |
 |-------------|----------------------------------|
