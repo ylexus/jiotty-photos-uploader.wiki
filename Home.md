@@ -20,4 +20,6 @@ The app is able to resume where it left off, so it will not attempt to re-upload
 
 To download an installer, go to [[Downloads|Downloads]].
  
+For suggestions and bug reports, feel free to [[browse for existing issues and create new ones here|https://github.com/ylexus/jiotty-photos-uploader/issues]].
+
 [[Privacy Policy|Privacy Policy]]
