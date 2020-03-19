@@ -18,7 +18,7 @@ will result in this layout in your Google Photos gallery:
 
 The app is able to resume where it left off, so it will not attempt to re-upload all those photos and videos it already uploaded, unless you ask it to. 
 
-[Download the latest version here](https://github.com/ylexus/jiotty-photos-uploader/releases/tag/1.0.1).
+[Download the latest version here](https://github.com/ylexus/jiotty-photos-uploader/releases/tag/1.0.2).
  
 For suggestions and bug reports, feel free to [browse for existing issues and create new ones here](https://github.com/ylexus/jiotty-photos-uploader/issues).
 
