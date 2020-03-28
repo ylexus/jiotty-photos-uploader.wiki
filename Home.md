@@ -26,6 +26,11 @@ No.
 2. If a photo or video has been uploaded by this app, and you selected not to resume uploads, Jiotty will upload it again, but Google Photos will match it to the previously uploaded photo, and no duplicate will be created.
 3. If a photo or video has been uploaded by yourself before via Google Photos web interface or a smartphone app, and you asked Jiotty to upload the same photo or video, Jiotty will upload it again, but Google Photos will match it to the previously uploaded photo, and no duplicate will be created. However, see limitations below in this case, namely, Jiotty will not be able to add it to a new album that matches the folder structure.
  
+## If an album existed, will a duplicate be created?
+No. 
+1. If the album was created by Jiotty before, it will just be reused.
+2. If the album was created by yourself via Google Photos we interface or app, it will not be reused - see limitations below. Instead, the items will not be added to any album. 
+
 # Limitations
 Google Photos does not allow applications to change anything that's been uploaded or created by the user directly.  
 
