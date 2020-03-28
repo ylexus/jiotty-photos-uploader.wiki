@@ -44,7 +44,8 @@ All restrictions above are unfortunate, but are caused by limitations of the Goo
 
 # Download
 [Download the latest version here](https://github.com/ylexus/jiotty-photos-uploader/releases/tag/1.0.2).
- 
+
+# Problems? 
 For suggestions and bug reports, feel free to [browse for existing issues and create new ones here](https://github.com/ylexus/jiotty-photos-uploader/issues).
 
 [[Privacy Policy|Privacy Policy]]
