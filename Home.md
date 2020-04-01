@@ -29,16 +29,16 @@ No.
 ## If an album existed, will a duplicate be created?
 No. 
 1. If the album was created by Jiotty before, it will just be reused.
-2. If the album was created by yourself via Google Photos we interface or app, it will not be reused - see limitations below. Instead, the items will not be added to any album. 
+2. If the album was created by yourself via Google Photos we interface or app, it will not be reused - see limitations below. The upload of all items located in the corresponding folder will fail. Please rename or delete the existing album and try uploading again.
 
 # Limitations
-Google Photos does not allow applications to change anything that's been uploaded or created by the user directly.  
+Google Photos does not allow applications like Jiotty Photos Uploader to change anything that's been uploaded or created by the user directly.  
 
 Also, we know that Google Photos is quite clever about duplicates: it will detect that a particular image is already uploaded and will not create a copy. Judging by what I experienced, the image must be the exact copy: if you edited in in any way or changed the format, it will not be matched to the existing one.
 
 Given the above, the following limitations exist:
-1. Jiotty will not be able to add the photo that you initially uploaded yourself to the corresponding folder-based album. The photo will remain in all the albums you added it to yourself, of course. 
-2. If an album was created by yourself in Google Photos, and this album happen to have the same name as the folder that you asked Jiotty to upload, then Jiotty will not be able to add any items to it. The items will still be uploaded, but will not be added to the album. See (1) above - if those photos were already present in any albums, they will of course remain there.
+1. Jiotty will not be able to add the photo that you uploaded yourself to the corresponding folder-based album. The photo will remain in all the albums you added it to yourself, and the upload will fail. Either delete this item from Google Photos manually and try uploading again, or ignore this error, if you are fine with the items remaining where they currently are in your library.
+2. If an album was created by yourself in Google Photos, and this album happen to have the same name as the folder that you asked Jiotty to upload, then Jiotty will not be able to add any items to it. The uploading of such items will fail. Please rename or delete the existing album and try uploading again.
 
 All restrictions above are unfortunate, but are caused by limitations of the Google Photos API.
 
