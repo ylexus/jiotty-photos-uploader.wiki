@@ -31,6 +31,9 @@ No.
 1. If the album was created by Jiotty before, it will just be reused.
 2. If the album was created by yourself via Google Photos we interface or app, it will not be reused - see limitations below. The upload of all items located in the corresponding folder will fail. Please rename or delete the existing album and try uploading again.
 
+## How do I ignore certain files or folders?
+Open Settings (Preferences on macOS) via menu and add file or folder patterns as regular expressions. If you do not know what regular expressions are, go google it :-) or simply add file names you want to ignore, one per line.
+
 # Limitations
 Google Photos does not allow applications like Jiotty Photos Uploader to change anything that's been uploaded or created by the user directly.  
 
