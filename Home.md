@@ -24,7 +24,7 @@ The app is able to resume where it left off, so it will not attempt to re-upload
 No. 
 1. If a photo or video has been uploaded by this app, and you selected to resume uploads, Jiotty will not even attempt to upload it again.
 2. If a photo or video has been uploaded by this app, and you selected not to resume uploads, Jiotty will upload it again, but Google Photos will match it to the previously uploaded photo, and no duplicate will be created.
-3. If a photo or video has been uploaded by yourself before via Google Photos web interface or a smartphone app, and you asked Jiotty to upload the same photo or video, Jiotty will upload it again, but Google Photos will match it to the previously uploaded photo, and no duplicate will be created. However, see limitations below in this case, namely, Jiotty will not be able to add it to a new album that matches the folder structure.
+3. If a photo or video has been uploaded by yourself before via Google Photos web interface or a smartphone app, and you asked Jiotty to upload the same photo or video, Jiotty will upload it again, but Google Photos will match it to the previously uploaded photo, and no duplicate will be created.
  
 ## If an album existed, will a duplicate be created?
 No. 
@@ -34,17 +34,16 @@ No.
 ## How do I ignore certain files or folders?
 Open Settings (Preferences on macOS) via menu and add file or folder patterns as regular expressions. If you do not know what regular expressions are, go google it :-) or simply add file names you want to ignore, one per line.
 
+## Sometimes the uploader seems to be stuck loading albums or uploading files
+This is most likely due to the [Google Photos API quota](https://developers.google.com/photos/library/guides/api-limits-quotas) of 10,000 requests per day per application. This quote is, unfortunately, shared by all users of the application. Since version 1.0.3, the uploader shows a flashing warning sign explaining what is happening. I will have to pay Google to increase the quota, but in order to do that I'll have to start charing users for the usage, which is not what I want. In the future I may be able to add an ability to supply your own Google project's credentials to work around the issue. For now the only solution is to wait or stop and try again later.
+
 # Limitations
 Google Photos does not allow applications like Jiotty Photos Uploader to change anything that's been uploaded or created by the user directly.  
 
 Also, we know that Google Photos is quite clever about duplicates: it will detect that a particular image is already uploaded and will not create a copy. Judging by what I experienced, the image must be the exact copy: if you edited in in any way or changed the format, it will not be matched to the existing one.
 
 Given the above, the following limitations exist:
-1. Jiotty will not be able to add the photo that you uploaded yourself to the corresponding folder-based album. The photo will remain in all the albums you added it to yourself, and the upload will fail. Either delete this item from Google Photos manually and try uploading again, or ignore this error, if you are fine with the items remaining where they currently are in your library.
-2. If an album was created by yourself in Google Photos, and this album happen to have the same name as the folder that you asked Jiotty to upload, then Jiotty will not be able to add any items to it. The uploading of such items will fail. Please rename or delete the existing album and try uploading again.
-
-All restrictions above are unfortunate, but are caused by limitations of the Google Photos API.
-
+1. If an album was created by yourself in Google Photos, and this album happen to have the same name as the folder that you asked Jiotty to upload, then Jiotty will not be able to add any items to it. The uploading of such items will fail. Please rename or delete the existing album and try uploading again.
 # Download
 [Download the latest version here](https://github.com/ylexus/jiotty-photos-uploader/releases/tag/1.0.2).
 
