@@ -2,7 +2,7 @@
 Jiotty Photos Uploader is a simple desktop application for Windows, macOS and Linux that scans a folder, including all subfolders, for photos and videos, and uploads them to your Google Photos gallery arranging into albums according to the directory structure.
 
 # How it works
-When creating albums, each album name is composed of all the intermediate folders in the hierarchy, separated by colon. For example, the following structure:
+When creating albums, each album name is composed of all the intermediate folders in the hierarchy, separated by colon. Each media item is uploaded to the album corresponding to its location in the folder hierarchy. For example, the following structure:
 ```
 Folder1
     photo1.jpg
