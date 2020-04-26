@@ -46,7 +46,7 @@ Also, we know that Google Photos is quite clever about duplicates: it will detec
 Given the above, the following limitations exist:
 1. If an album was created by yourself in Google Photos, and this album happen to have the same name as the folder that you asked Jiotty to upload, then Jiotty will not be able to add any items to it. The uploading of such items will fail. Please rename or delete the existing album and try uploading again.
 # Download
-[Download the latest version here](https://github.com/ylexus/jiotty-photos-uploader/releases/tag/1.0.4).
+[Download the latest version here](https://github.com/ylexus/jiotty-photos-uploader/releases/tag/1.0.5).
 
 # Problems? 
 For suggestions and bug reports, feel free to [browse for existing issues and create new ones here](https://github.com/ylexus/jiotty-photos-uploader/issues) or post to [Google Groups](https://groups.google.com/forum/#!forum/jiotty-photos-uploader-support)
