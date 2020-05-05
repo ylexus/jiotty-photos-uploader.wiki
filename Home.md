@@ -24,7 +24,7 @@ The app is able to resume where it left off, so it will not attempt to re-upload
 No. 
 1. If a photo or video has been uploaded by this app, and you selected to resume uploads, Jiotty will not even attempt to upload it again.
 2. If a photo or video has been uploaded by this app, and you selected not to resume uploads, Jiotty will upload it again, but Google Photos will match it to the previously uploaded photo, and no duplicate will be created.
-3. If a photo or video has been uploaded by yourself before via Google Photos web interface or a smartphone app, and you asked Jiotty to upload the same photo or video, Jiotty will upload it again, but Google Photos will match it to the previously uploaded photo, and no duplicate will be created.
+3. If a photo or video has been uploaded by yourself before via Google Photos web interface or a smartphone app, and you asked Jiotty to upload the same photo or video, Jiotty will upload it again, but Google Photos will match it to the previously uploaded photo, and no duplicate will be created. The photo will be added to the album that matches the folder.
  
 ## If an album existed, will a duplicate be created?
 No. 
