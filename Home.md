@@ -14,12 +14,15 @@ will result in this layout in your Google Photos gallery:
 
 | Media item  | Will be uploaded to album        |
 |-------------|----------------------------------|
-| photo1.jpg | Folder1                          |
-| photo2.jpg | *Will not be added to any album* |
+| photo1.jpg  | Folder1                          |
+| photo2.jpg  | *Will not be added to any album* |
 | video1.mov  | Folder1: Folder2                 |
 
 The app is able to resume where it left off, so it will not attempt to re-upload all those photos and videos it already uploaded, unless you ask it to. 
 # FAQ
+## Can I upload photos in "high resolution" instead of "original resolution"?
+No. Google Photos API does not support this (true as of May 2020). So all media uploaded will be in original resolution and so will take up space in your Google Account.
+
 ## If a photo has already been uploaded, will duplicate be created?
 No. 
 1. If a photo or video has been uploaded by this app, and you selected to resume uploads, Jiotty will not even attempt to upload it again.
