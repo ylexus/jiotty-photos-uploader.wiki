@@ -26,10 +26,10 @@ No. Google Photos API does not support this (true as of May 2020). So all media 
 ## If a photo has already been uploaded, will duplicate be created?
 No. 
 1. If a photo or video has been uploaded by this app, and you selected to resume uploads, Jiotty will not even attempt to upload it again.
-2. If a photo or video has been uploaded by this app, and you selected not to resume uploads, Jiotty will upload it again, but Google Photos will match it to the previously uploaded photo, and no duplicate will be created.
-3. If a photo or video has been uploaded by yourself before via Google Photos web interface or a smartphone app, or any other 3rd party app, and you asked Jiotty to upload the same photo or video, Jiotty will upload it again, but Google Photos will match it to the previously uploaded photo, and no duplicate will be created. Then:
-  a. If you select the upload method titled "Some of the files I will upload are already uploaded..." in Preferences, then Jiotty will add this photo to the album that matches the folder. 
-  b. If you selected the other option, due to the Google Photos API limitation, Jiotty will not be able to add it to the corresponding album. See more on limitations below.
+1. If a photo or video has been uploaded by this app, and you selected not to resume uploads, Jiotty will upload it again, but Google Photos will match it to the previously uploaded photo, and no duplicate will be created.
+1. If a photo or video has been uploaded by yourself before via Google Photos web interface or a smartphone app, or any other 3rd party app, and you asked Jiotty to upload the same photo or video, Jiotty will upload it again, but Google Photos will match it to the previously uploaded photo, and no duplicate will be created. Then:
+    1. If you select the upload method titled "Some of the files I will upload are already uploaded..." in Settings (Preferences in macOS), then Jiotty will add this photo to the album that matches the folder. 
+    1. If you selected the other option, due to the Google Photos API limitation, Jiotty will not be able to add it to the corresponding album. See more on limitations below.
  
 ## If an album existed, will a duplicate be created?
 No. 
