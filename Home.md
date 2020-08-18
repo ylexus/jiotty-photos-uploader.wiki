@@ -55,4 +55,7 @@ Certain limitations exist because Google Photos API does not allow applications 
 # Problems? 
 For suggestions and bug reports, feel free to [browse for existing issues and create new ones here](https://github.com/ylexus/jiotty-photos-uploader/issues) or post to [Google Groups](https://groups.google.com/forum/#!forum/jiotty-photos-uploader-support)
 
+# Support the project
+I am developing the application in my free time. If you find it useful, I would appreciate if you supported the project by [donating here](https://paypal.me/yudichev). 
+
 [[Privacy Policy|Privacy Policy]]
