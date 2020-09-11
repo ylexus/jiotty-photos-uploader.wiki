@@ -2,13 +2,14 @@
 Jiotty Photos Uploader is a simple desktop application for Windows, macOS and Linux that scans a folder, including all subfolders, for photos and videos, and uploads them to your Google Photos gallery arranging into albums according to the directory structure.
 
 # How it works
-When creating albums, each album name is composed of all the intermediate folders in the hierarchy, separated by colon. Each media item is uploaded to the album corresponding to its location in the folder hierarchy. For example, the following structure:
+When creating albums, each album name is composed of all the intermediate folders in the hierarchy, separated by colon. Each media item is uploaded to the album corresponding to its location in the folder hierarchy. For example, if you have the following structure on your disk, and you ask Jiotty to upload "Root Folder":
 ```
-Folder1
-    photo1.jpg
-    Folder2
-       video1.mov    
-photo2.jpg
+Root Folder
+    Folder1
+        photo1.jpg
+        Folder2
+           video1.mov    
+    photo2.jpg
 ```
 will result in this layout in your Google Photos gallery:
 
@@ -18,6 +19,27 @@ will result in this layout in your Google Photos gallery:
 | photo2.jpg  | *Will not be added to any album* |
 | video1.mov  | Folder1: Folder2                 |
 
+## Configurable directory depth level
+Since version 1.5.0, you can optionally configure the folder level to be used as albums in settings/preferences. It specifies how many levels of folder nesting will be used as albums. All files in all folders deeper than the specified level will be flattened. 
+For example, the files organised as shown above will be added to the following albums if you set the threshold to **2**:
+
+| Media item  | Will be uploaded to album        |
+|-------------|----------------------------------|
+| photo1.jpg  | Folder1                          |
+| photo2.jpg  | *Will not be added to any album* |
+| video1.mov  | Folder1                          |
+
+Note that Folder2 will still be processed, but not used as an album, because it's on level 3. Instead, files in Folder2 and all its sub-folders will be added to album "Folder1". Now let's see what happens when you set the threshold to **1**:
+
+| Media item  | Will be uploaded to album        |
+|-------------|----------------------------------|
+| photo1.jpg  | *Will not be added to any album* |
+| photo2.jpg  | *Will not be added to any album* |
+| video1.mov  | *Will not be added to any album* |
+
+This time, because **1** is the level of the "Root Folder", none of the sub-folders of the "Root Folder" are used as albums, and so no albums are created at all.
+
+## Resuming uploads
 The app is able to resume where it left off, so it will not attempt to re-upload all those photos and videos it already uploaded, unless you ask it to. 
 # FAQ
 ## Can I upload photos in "high resolution" instead of "original resolution"?
