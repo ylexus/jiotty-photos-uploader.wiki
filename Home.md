@@ -40,7 +40,20 @@ Note that Folder2 will still be processed, but not used as an album, because it'
 This time, because **1** is the level of the "Root Folder", none of the sub-folders of the "Root Folder" are used as albums, and so no albums are created at all.
 
 ## Resuming uploads
-The app is able to resume where it left off, so it will not attempt to re-upload all those photos and videos it already uploaded, unless you ask it to. 
+The app is able to resume where it left off, so it will not attempt to re-upload all those photos and videos it already uploaded, unless you ask it to.
+## Command Line Interface
+Since version 1.5.0 the app has a command line interface. It's simple and intuitive - just run the main binary with "-h" option to see the list of available options. Running the binary without any options will run the app as a GUI. 
+The binaries are located here:
+
+| OS         | Path                                                   | Comment |
+|------------|--------------------------------------------------------|---------|
+| Linux      | `/opt/jiotty-photos-uploader/bin/JiottyPhotosUploader` ||
+| macOS      | `/Applications/Jiotty\ Photos\ Uploader.app/Contents/MacOS/Jiotty\ Photos\ Uploader` | if dragged to standard Applications folder |
+| Windows 7  | `%LOCALAPPDATA%\Jiotty Photos Uploader\Jiotty Photos Uploader.exe` ||
+| Windows 10 | varies | If installed via .appx file, then, while I was able to find the executable, I was unable to launch it manually. If you know how, let me know. And in any case, who needs command line on Windows? |
+
+Note that the app, when invoked via the command line, uses same settings/preferences as when started normally as a GUI. There is no way to change settings via CLI, To change settings, run the GUI. 
+ 
 # FAQ
 ## Can I upload photos in "high resolution" instead of "original resolution"?
 No. Google Photos API does not support this (true as of May 2020). So all media uploaded will be in original resolution and so will take up space in your Google Account.
