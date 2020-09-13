@@ -50,7 +50,7 @@ The binaries are located here:
 | Linux      | `/opt/jiotty-photos-uploader/bin/JiottyPhotosUploader` ||
 | macOS      | `/Applications/Jiotty\ Photos\ Uploader.app/Contents/MacOS/Jiotty\ Photos\ Uploader` | if dragged to standard Applications folder |
 | Windows 7  | `%LOCALAPPDATA%\Jiotty Photos Uploader\Jiotty Photos Uploader.exe` ||
-| Windows 10 | varies | If installed via .appx file, then, while I was able to find the executable, I was unable to launch it manually. If you know how, let me know. And in any case, who needs command line on Windows? |
+| Windows 10 | varies | I was unable to launch the binary manually if it was installed via .appx file. If you know how, let me know by [raising an issue on GitHub](https://github.com/ylexus/jiotty-photos-uploader/issues). And in any case, who needs command line on Windows? You can install the Windows 7 version via .msi (it's the same app, but unsigned, so Windows will complain about that), then run it from the Windows 7 path above - this works.|
 
 Note that the app, when invoked via the command line, uses same settings/preferences as when started normally as a GUI. There is no way to change settings via CLI, To change settings, run the GUI. 
  
