@@ -72,7 +72,7 @@ No.
 2. If the album was created by yourself via Google Photos we interface or app, it will not be reused - see limitations below. The upload of all items located in the corresponding folder will fail. Please rename or delete the existing album and try uploading again.
 
 ## How do I ignore certain files or folders?
-Open Settings (Preferences on macOS) via menu and add file or folder patterns as regular expressions. If you do not know what regular expressions are, go google it :-) or simply add file names you want to ignore, one per line.
+Open Settings (Preferences on macOS) via menu and add file or folder patterns as simple glob patterns or regular expressions. If you do not know what glob patterns or regular expressions are, go google it :-) or simply add file names you want to ignore, one per line, prefixed with `glob:**`, for example, `glob:**/description.txt`.
 
 ## Sometimes the uploader seems to be stuck loading albums or uploading files
 This is most likely due to the [Google Photos API quota](https://developers.google.com/photos/library/guides/api-limits-quotas) of 10,000 requests per day per application. This quota is, unfortunately, shared by all users of the application. Since version 1.0.3, the uploader shows a flashing warning sign explaining what is happening. I will have to pay Google to increase the quota, but in order to do that I'll have to start charging users for the usage, which is not what I want. In the future I may be able to add an ability to supply your own Google project's credentials to work around the issue. For now the only solution is to wait or stop and try again later.
