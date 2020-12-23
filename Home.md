@@ -56,7 +56,17 @@ Note that the app, when invoked via the command line, uses same settings/prefere
  
 # FAQ
 ## Can I upload photos in "high resolution" instead of "original resolution"?
-No. Google Photos API does not support this (true as of May 2020). So all media uploaded will be in original resolution and so will take up space in your Google Account.
+Not directly. Google Photos API does not support this (true as of May 2020). So all media uploaded will be in original resolution and so will take up space in your Google Account.
+However, user @grantpinkerton [suggested the following workaround](https://github.com/ylexus/jiotty-photos-uploader/issues/22#issuecomment-618346027). User @martonthenagy thinks prompts that this option ["will probably be removed or changed by Google on 2021.07.01"](https://github.com/ylexus/jiotty-photos-uploader/issues/84#issue-772120846).
+> I was uploading a lot of images so for me it was easier to buy 100gb of space for a month, upload everything i needed, compress the images every day and then cancel my 100gb subscription. Hope that helps.
+> * Buy enough Google Storage for 1 month to hold all of your library.
+> * Upload your library using Jiotty.
+> * Go to photos.google.com, and click on the hamburger menu after signing in with the account.
+> * Click on Settings, and switch to High Quality. As soon as you do that, you will see a prompt “Recover XYZ.abc GB of storage by also compressing existing items (this can’t be undone).”
+> * Check the box and click on the Confirm button. Google Photos will start reducing the size of the photo of the uploaded images to match with High Quality. You should see a message, “Compressing photos & videos to high quality.”. Depending on the size of the images and videos uploaded in Original quality, it may take time. You can close the windows and come back later to check how much storage was recovered. You can note down the amount of storage space left, which is available with the Original radio button option.
+> * Cancel the storage subscription.
+>
+> Note: You can only restore storage once a day.
 
 ## If a photo has already been uploaded, will duplicate be created?
 No. 
