@@ -79,7 +79,7 @@ No.
 ## If an album existed, will a duplicate be created?
 No. 
 1. If the album was created by Jiotty before, it will just be reused.
-2. If the album was created by yourself via Google Photos we interface or app, it will not be reused - see limitations below. The upload of all items located in the corresponding folder will fail. Please rename or delete the existing album and try uploading again.
+2. If the album was created by yourself via Google Photos web interface or app, it will not be reused - see limitations below. The upload of all items located in the corresponding folder will fail. Please rename or delete the existing album and try uploading again.
 
 ## How do I ignore certain files or folders?
 Open Settings (Preferences on macOS) via menu and add file or folder patterns as simple glob patterns or regular expressions. If you do not know what glob patterns or regular expressions are, go google it :-) or simply add file names you want to ignore, one per line, prefixed with `glob:**`, for example, `glob:**/description.txt`.
