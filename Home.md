@@ -55,7 +55,7 @@ The binaries are located here:
 Note that the app, when invoked via the command line, uses same settings/preferences as when started normally as a GUI. There is no way to change settings via CLI, To change settings, run the GUI. 
 
 # Using your own Google API Client Secret
-This is an advanced option that will allow you to have your own independent quota on number of uploaded files per day (see Limitations below). The steps to set it up are slightly complex, but this is the best solution to the limited Google API quote problem described in the Limitations section. To set it up perform the following steps. 
+This is an advanced option that will allow you to have your own independent quota on number of uploaded files per day (see Limitations below). The steps to set it up are slightly complex, but this is the best solution to the limited Google API quote problem described in the Limitations section. This option is available from Jiotty version 1.8.0. To set it up perform the following steps. 
 
 *IMPORTANT*. This is for advanced users who understand what they are doing. If at any point you become concerned about the safety or any other aspect, stop and switch back to Shared Secret in settings.
 
