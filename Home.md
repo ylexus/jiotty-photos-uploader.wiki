@@ -53,6 +53,47 @@ The binaries are located here:
 | Windows 10 | varies | I was unable to launch the binary manually if it was installed via .appx file. If you know how, let me know by [raising an issue on GitHub](https://github.com/ylexus/jiotty-photos-uploader/issues). And in any case, who needs command line on Windows? You can install the Windows 7 version via .msi (it's the same app, but unsigned, so Windows will complain about that), then run it from the Windows 7 path above - this works.|
 
 Note that the app, when invoked via the command line, uses same settings/preferences as when started normally as a GUI. There is no way to change settings via CLI, To change settings, run the GUI. 
+
+# Using your own Google API Client Secret
+This is an advanced option that will allow you to have your own independent quota on number of uploaded files per day (see Limitations below). The steps to set it up are slightly complex, but this is the best solution to the limited Google API quote problem described in the Limitations section. To set it up perform the following steps. 
+
+*IMPORTANT*. This is for advanced users who understand what they are doing. If at any point you become concerned about the safety or any other aspect, stop and switch back to Shared Secret in settings.
+
+1. Go to https://console.cloud.google.com/, Ensure you're logged in with **the same** Google account that owns the Google Photos library you want to upload to. You can check the account by pointing at the icon on the top right.
+2.  If you see a rich dashboard, it means you have already created at least one google project in Google Cloud. In this case, you are likely to know what to do anyway, so this guide is not for you. If you see an empty page with the "create project" button - click it!
+3. Enter "Jiotty" in the name field. Click Create.
+4. In the APIs panel, click on "Go to APIs Overview".
+5. On the top, click "+ ENABLE APIS AND SERVICES"
+6. In the search box, type "photos library" - there should be one result.
+7. Click on "Photos Library API".
+8. Click the ENABLE button.
+9. In the top left bar, click Credentials
+10. Click "CONFIGURE CONSENT SCREEN" button
+11. Select User Type = EXTERNAL and click the CREATE button.
+12. Fill the form 
+    * App Name: Jiotty
+    * User Support Email: choose your email, should be the only option 
+    * Developer Contact Information: enter same gmail e-mail
+13. Click SAVE AND CONTINUE - you should be moved to "Scopes" step.
+14. Click ADD OR REMOVE SCOPES
+15. In the text field under "Manually add scopes", enter `https://www.googleapis.com/auth/photoslibrary` and click ADD TO TABLE. You should now see this scope ticked above with the description "See, upload, and organize items in your Google Photos library".
+16. Click UPDATE button.
+17. Click SAVE AND CONTINUE - you should be moved to "Test Users" step.
+18. Click SAVE AND CONTINUE again, then click BACK TO DASHBOARD.
+19. You should now be on the "OAuth consent screen". Click PUBLISH APP, then click CONFIRM.
+20. In the left bar, click Credentials.
+21. On the top, click + CREATE CREDENTIALS, then Select OAuth Client ID
+22. Select
+    * Application Type = `Desktop app`
+    * Name: `Jiotty Client`
+23. Click CREATE
+24. Click OK to close the dialog
+25. In the "OAuth 2.0 Client IDs" table there should now be one entry - click the downwards pointing arrow icon to download the CLient Secret file to your computer.
+26. In Jiotty Settings/Preferences, in the "Custom Google API Client Secret" section, select the option to use your own client secret, then in the dialog point to the file you've just downloaded.
+27. Click "Logout to apply changes"
+28. In the Jiotty login dialog, on the top it should now say that you're using your own Google API Secret. Login normally, but expect to see the unverified app warning from Google - this is because you've effectively just created your own Google app identity and it's obviously not verified by Google.
+29. On the unverified warning page, click Advanced, then Go to Jiotty (unsafe).
+30. Finish the login sequence and you're done
  
 # FAQ
 ## Can I upload photos in "high resolution" instead of "original resolution"?
@@ -85,7 +126,7 @@ No.
 Open Settings (Preferences on macOS) via menu and add file or folder patterns as simple glob patterns or regular expressions. If you do not know what glob patterns or regular expressions are, go google it :-) or simply add file names you want to ignore, one per line, prefixed with `glob:**`, for example, `glob:**/description.txt`.
 
 ## Sometimes the uploader seems to be stuck loading albums or uploading files
-This is most likely due to the [Google Photos API quota](https://developers.google.com/photos/library/guides/api-limits-quotas) of 10,000 requests per day per application. This quota is, unfortunately, shared by all users of the application. Since version 1.0.3, the uploader shows a flashing warning sign explaining what is happening. I will have to pay Google to increase the quota, but in order to do that I'll have to start charging users for the usage, which is not what I want. In the future I may be able to add an ability to supply your own Google project's credentials to work around the issue. For now the only solution is to wait or stop and try again later.
+This is most likely due to the [Google Photos API quota](https://developers.google.com/photos/library/guides/api-limits-quotas) of 10,000 requests per day per application. This quota is, unfortunately, shared by all users of the application. Since version 1.0.3, the uploader shows a flashing warning sign explaining what is happening. I will have to pay Google to increase the quota, but in order to do that I'll have to start charging users for the usage, which is not what I want. Since version 1.8.0, there is a slightly geeky, but plausible solution, which is to switch to using your own Google API Client Secret - see a section about this above.
 
 # Limitations
 Certain limitations exist because Google Photos API does not allow applications to do certain things that a user can do using Google Photos native apps or web interface.
