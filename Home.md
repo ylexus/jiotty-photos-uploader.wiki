@@ -113,15 +113,15 @@ However, user @grantpinkerton [suggested the following workaround](https://githu
 
 ## If a photo has already been uploaded, will duplicate be created?
 No. 
-1. If a photo or video has been uploaded by this app (with the same Client Secret, if using [own Google API secrets](#using-your-own-google-api-client-secret)), and you selected to resume uploads, Jiotty will not even attempt to upload it again.
-1. If a photo or video has been uploaded by this app (with the same Client Secret, if using [own Google API secrets](#using-your-own-google-api-client-secret)), and you selected not to resume uploads, Jiotty will upload it again, but Google Photos will match it to the previously uploaded photo, and no duplicate will be created.
+1. If a photo or video has been uploaded by Jiotty (with the same Client Secret, if using [own Google API secrets](#using-your-own-google-api-client-secret)), and you selected to resume uploads, Jiotty will not even attempt to upload it again.
+1. If a photo or video has been uploaded by Jiotty (with the same Client Secret, if using [own Google API secrets](#using-your-own-google-api-client-secret)), and you selected not to resume uploads, Jiotty will upload it again, but Google Photos will match it to the previously uploaded photo, and no duplicate will be created.
 1. If a photo or video has been uploaded by yourself before via Google Photos web interface or a smartphone app, or any other 3rd party app, or by Jiotty using a different [Google API Client Secret](#using-your-own-google-api-client-secret), and you asked Jiotty to upload the same photo or video, Jiotty will upload it again, but Google Photos will match it to the previously uploaded photo, and no duplicate will be created. Then:
     1. If you select the upload method titled "Some of the files I will upload are already uploaded..." in Settings (Preferences in macOS), then Jiotty will add this photo to the album that matches the folder. 
     1. If you selected the other option, due to the Google Photos API limitation, Jiotty will not be able to add it to the corresponding album. See more on limitations below.
  
 ## If an album existed, will a duplicate be created?
 No. 
-1. If the album was created by Jiotty before, it will just be reused.
+1. If the album was created by Jiotty before (with the same Client Secret, if using [own Google API secrets](#using-your-own-google-api-client-secret)), it will just be reused.
 2. If the album was created by yourself via Google Photos web interface or app, or by Jiotty using a different [Google API Client Secret](#using-your-own-google-api-client-secret), it will not be reused - see [Limitations](#limitations). The upload of all items located in the corresponding folder will fail. Please rename or delete the existing album and try uploading again.
 
 ## How do I ignore certain files or folders?
