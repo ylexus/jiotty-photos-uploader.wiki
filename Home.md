@@ -57,11 +57,11 @@ Note that the app, when invoked via the command line, uses same settings/prefere
 # Using your own Google API Client Secret
 This is an advanced option that will allow you to have your own independent quota on number of uploaded files per day (see Limitations below). The steps to set it up are slightly complex, but this is the best solution to the limited Google API quote problem described in the Limitations section. This option is available from Jiotty version 1.8.0. To set it up perform the following steps. 
 
-*IMPORTANT NOTICE 1*. This is for advanced users who understand what they are doing. If at any point you become concerned about the safety or any other aspect, stop and switch back to Shared Secret in settings.
+**IMPORTANT NOTICE 1**. This is for advanced users who understand what they are doing. If at any point you become concerned about the safety or any other aspect, stop and switch back to Shared Secret in settings.
 
-*IMPORTANT NOTICE 2*. If using a custom Google API Client Secret, try using the same one for the whole upload, and not mix and match shared and personal secrets, or different personal secrets. Switching to a different secret makes everything done by Jiotty before look like having been done by a 3rd party app, with all the limitations applied accordingly. See limitations section below.
+**IMPORTANT NOTICE 2**. If using a custom Google API Client Secret, try using the same one for the whole upload, and not mix and match shared and personal secrets, or different personal secrets. Switching to a different secret makes everything done by Jiotty before look like having been done by a 3rd party app, with all the limitations applied accordingly. See limitations section below.
 
-1. Go to https://console.cloud.google.com/, Ensure you're logged in with **the same** Google account that owns the Google Photos library you want to upload to. You can check the account by pointing at the icon on the top right.
+1. Go to https://console.cloud.google.com/. Ensure you're logged in with **the same** Google account that owns the Google Photos library you want to upload to. You can check the account by pointing at the icon on the top right.
 2.  If you see a rich dashboard, it means you have already created at least one google project in Google Cloud. In this case, you are likely to know what to do anyway, so this guide is not for you. If you see an empty page with the "create project" button - click it!
 3. Enter "Jiotty" in the name field. Click Create.
 4. In the APIs panel, click on "Go to APIs Overview".
