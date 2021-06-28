@@ -62,40 +62,46 @@ This is an advanced option that will allow you to have your own independent quot
 **IMPORTANT NOTICE 2**. If using a custom Google API Client Secret, try using the same one for the whole upload, and not mix and match shared and personal secrets, or different personal secrets. Switching to a different secret makes everything done by Jiotty before look like having been done by a 3rd party app, with all the limitations applied accordingly. See [Limitations](#limitations) section.
 
 1. Go to https://console.cloud.google.com/. Ensure you're logged in with **the same** Google account that owns the Google Photos library you want to upload to. You can check the account by pointing at the icon on the top right.
-2.  If you see a rich dashboard, it means you have already created at least one google project in Google Cloud. In this case, you are likely to know what to do anyway, so this guide is not for you. If you see an empty page with the "create project" button - click it!
-3. Enter "Jiotty" in the name field. Click Create.
-4. In the APIs panel, click on "Go to APIs Overview".
-5. On the top, click "+ ENABLE APIS AND SERVICES"
-6. In the search box, type "photos library" - there should be one result.
-7. Click on "Photos Library API".
-8. Click the ENABLE button.
-9. In the top left bar, click Credentials
-10. Click "CONFIGURE CONSENT SCREEN" button
-11. Select User Type = EXTERNAL and click the CREATE button.
-12. Fill the form 
+1.  If you see a rich dashboard, it means you have already created at least one google project in Google Cloud. In this case, you are likely to know what to do anyway, so this guide is not for you. If you see an empty page with the "create project" button - click it!
+1. Enter "Jiotty" in the name field. Click Create.
+1. In the APIs panel, click on "Go to APIs Overview".
+1. Go back to APIs panel, click on "Go to APIs Overview".
+1. On the top, click "+ ENABLE APIS AND SERVICES"
+1. In the search box, type "drive".
+1. Click on "Google Drive API".
+1. Click the ENABLE button.
+1. Go back to "APIs & Services"
+1. On the top, click "+ ENABLE APIS AND SERVICES" again
+1. In the search box, type "photos library" - there should be one result.
+1. Click on "Photos Library API".
+1. Click the ENABLE button.
+1. In the top left bar, click Credentials
+1. Click "CONFIGURE CONSENT SCREEN" button
+1. Select User Type = EXTERNAL and click the CREATE button.
+1. Fill the form 
     * App Name: Jiotty
     * User Support Email: choose your email, should be the only option 
     * Developer Contact Information: enter same gmail e-mail
-13. Click SAVE AND CONTINUE - you should be moved to "Scopes" step.
-14. Click ADD OR REMOVE SCOPES
-15. In the text field under "Manually add scopes", enter `https://www.googleapis.com/auth/photoslibrary` and click ADD TO TABLE. You should now see this scope ticked above with the description "See, upload, and organize items in your Google Photos library".
-16. Click UPDATE button.
-17. Click SAVE AND CONTINUE - you should be moved to "Test Users" step.
-18. Click SAVE AND CONTINUE again, then click BACK TO DASHBOARD.
-19. You should now be on the "OAuth consent screen". Click PUBLISH APP, then click CONFIRM.
-20. In the left bar, click Credentials.
-21. On the top, click + CREATE CREDENTIALS, then Select OAuth Client ID
-22. Select
+1. Click SAVE AND CONTINUE - you should be moved to "Scopes" step.
+1. Click ADD OR REMOVE SCOPES
+1. In the text field under "Manually add scopes", enter `https://www.googleapis.com/auth/photoslibrary` and click ADD TO TABLE. You should now see this scope ticked above with the description "See, upload, and organize items in your Google Photos library".
+1. Click UPDATE button.
+1. Click SAVE AND CONTINUE - you should be moved to "Test Users" step.
+1. Click SAVE AND CONTINUE again, then click BACK TO DASHBOARD.
+1. You should now be on the "OAuth consent screen". Click PUBLISH APP, then click CONFIRM.
+1. In the left bar, click Credentials.
+1. On the top, click + CREATE CREDENTIALS, then Select OAuth Client ID
+1. Select
     * Application Type = `Desktop app`
     * Name: `Jiotty Client`
-23. Click CREATE
-24. Click OK to close the dialog
-25. In the "OAuth 2.0 Client IDs" table there should now be one entry - click the downwards pointing arrow icon to download the CLient Secret file to your computer.
-26. In Jiotty Settings/Preferences, in the "Custom Google API Client Secret" section, select the option to use your own client secret, then in the dialog point to the file you've just downloaded.
-27. Click "Logout to apply changes"
-28. In the Jiotty login dialog, on the top it should now say that you're using your own Google API Secret. Login normally, but expect to see the unverified app warning from Google - this is because you've effectively just created your own Google app identity and it's obviously not verified by Google.
-29. On the unverified warning page, click Advanced, then Go to Jiotty (unsafe).
-30. Finish the login sequence and you're done
+1. Click CREATE
+1. Click OK to close the dialog
+1. In the "OAuth 2.0 Client IDs" table there should now be one entry - click the downwards pointing arrow icon to download the CLient Secret file to your computer.
+1. In Jiotty Settings/Preferences, in the "Custom Google API Client Secret" section, select the option to use your own client secret, then in the dialog point to the file you've just downloaded.
+1. Click "Logout to apply changes"
+1. In the Jiotty login dialog, on the top it should now say that you're using your own Google API Secret. Login normally, but expect to see the unverified app warning from Google - this is because you've effectively just created your own Google app identity and it's obviously not verified by Google.
+1. On the unverified warning page, click Advanced, then Go to Jiotty (unsafe).
+1. Finish the login sequence and you're done
  
 # FAQ
 ## Can I upload photos in "high resolution" instead of "original resolution"?
