@@ -1,6 +1,9 @@
 <img src="https://github.com/ylexus/jiotty-photos-uploader/wiki/images/screenshot-upload-screen.png" width="400" align="right">
 Jiotty Photos Uploader is a simple desktop application for Windows, macOS and Linux that scans a folder, including all subfolders, for photos and videos, and uploads them to your Google Photos gallery arranging into albums according to the folder structure.
 
+# Download
+[Download the latest version here](https://github.com/ylexus/jiotty-photos-uploader/releases/latest).
+
 # How it works
 When creating albums, each album name is composed of all the intermediate folders in the hierarchy, separated by colon (or anything else that you want). Each media item is uploaded to the album corresponding to its location in the folder hierarchy. For example, if you have the following structure on your disk, and you ask Jiotty to upload "Root Folder":
 ```
@@ -142,9 +145,6 @@ Certain limitations exist because Google Photos API does not allow applications 
 2. If a photo or video has been uploaded by yourself before via Google Photos web interface or a smartphone app, or any other 3rd party app, or by Jiotty using a different [Google API Client Secret](#using-your-own-google-api-client-secret), and you asked Jiotty to upload the same photo or video, Jiotty will upload it again, but Google Photos will match it to the previously uploaded photo, and no duplicate will be created. If you select the upload method titled "Some of the files I will upload are already uploaded..." in Settings/Preferences, then Jiotty will add this photo to the album that matches the folder, as expected. Otherwise, Jiotty will not be able to add this photo to the album that matches the folder, due to the Google Photos API limitation described here: https://developers.google.com/photos/library/guides/manage-albums#adding-items-to-album.
 3. Google Photos knows a lot of media formats. It is able to extract creation date and time from an image or video file's metadata, such as EXIF or similar, i.e. the date/time written by your camera into the file, and assign this date/time to the item in your library. This works with Jiotty uploads too. However, when you upload an item that does *not* have creation time in its metadata, Google Photos web interface uses the file's modification time. This is the time you last written to the file, not the time the photo/video was actually taken. This is less reliable than metadata, but in many cases it's better than nothing. Unfortunately, Google Photos API does not allow setting dates and times on uploaded media. Therefore, Jiotty is unable to emulate same behaviour. So if your file does not have creation date/time in its metadata, Google Photos will use the date/time the file was uploaded, not the time it was last modified on your disk. The only workaround you can apply here is use tools like https://exiftool.org or similar and some scripting skills to update metadata in your files to match the file's modification time and then upload this files using Jiotty. 
 4. Google Photos API does not support uploading media in "high" resolution (true as of May 2021). So all uploaded media will be in "original" resolution and so will take up space in your Google Account. However, see [this workaround](#can-i-upload-photos-in-high-resolution-instead-of-original-resolution). 
-
-# Download
-[Download the latest version here](https://github.com/ylexus/jiotty-photos-uploader/releases/latest).
 
 # Problems? 
 For suggestions and bug reports, feel free to [browse for existing issues and create new ones here](https://github.com/ylexus/jiotty-photos-uploader/issues) or post to [Google Groups](https://groups.google.com/forum/#!forum/jiotty-photos-uploader-support)
