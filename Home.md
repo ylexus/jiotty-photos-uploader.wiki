@@ -100,6 +100,7 @@ This is an advanced option that will allow you to have your own independent quot
 1. Click CREATE
 1. Click OK to close the dialog
 1. In the "OAuth 2.0 Client IDs" table there should now be one entry - click the downwards pointing arrow icon to download the CLient Secret file to your computer.
+1. If using Google Workspace account, this may be needed, [as suggested by a user](https://github.com/ylexus/jiotty-photos-uploader/issues/125#issuecomment-1469933582): Go to Google Admin Console > Apps > Google Workspace > Settings for Drive and Docs > Features and Applications > Drive SDK > Click Allow.
 1. In Jiotty Settings/Preferences, in the "Custom Google API Client Secret" section, select the option to use your own client secret, then in the dialog point to the file you've just downloaded.
 1. Click "Logout to apply changes"
 1. In the Jiotty login dialog, on the top it should now say that you're using your own Google API Secret. Login normally, but expect to see the unverified app warning from Google - this is because you've effectively just created your own Google app identity and it's obviously not verified by Google.
