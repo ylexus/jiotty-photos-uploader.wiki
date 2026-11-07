@@ -1,3 +1,3 @@
-Your privacy is important to us. Jiotty Photos Uploader does not store any personal information outside of your own computer. Your Google account login credentials are stored in an encrypted form on your computer only and are only used to connect to Google Photos. Your media, such as photos and videos, are uploaded to your Google Photos gallery and are never copied anywhere else.
+The privacy policy of Jiotty Photos Uploader is at https://ylexus.github.io/jiotty-photos-uploader/privacy-policy.html.
 
-This policy is effective as of 17 January 2020.
+In short: the app runs entirely on your computer and there is no Jiotty server. Your login and your upload history are stored on your computer only, and your photos and videos are uploaded to your own Google Photos library and nowhere else. The policy lists each permission the app asks for in your Google account and what it is used for.
