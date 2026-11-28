@@ -7,7 +7,7 @@ Jiotty Photos Uploader is a free desktop application for Windows and macOS that 
 * **Windows 10 and 11:** download the `.msi` file and run it. The installer is not signed, so Windows SmartScreen may say it "protected your PC": click "More info", then "Run anyway". The app installs for your user only and needs no administrator rights.
 * **macOS:** download the `.dmg` file for your Mac (`arm64` for Apple silicon, `x64` for Intel), open it and drag the app to the Applications folder.
 
-The first time you start the app it asks you to log in to your Google account and to allow the permissions it needs. The [privacy policy](https://ylexus.github.io/jiotty-photos-uploader/privacy-policy.html) explains what each permission is used for.
+The first time you start the app it asks you to log in to your Google account and to allow the permissions it needs. The [privacy policy](https://jiotty-photos-uploader.yudichev.net/privacy-policy.html) explains what each permission is used for.
 
 Linux and Raspberry Pi versions are no longer provided. The older Linux releases stopped working in 2025, when Google changed the Google Photos API.
 
